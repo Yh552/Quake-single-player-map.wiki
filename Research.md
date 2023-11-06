@@ -31,4 +31,4 @@ Link :[https://www.shutterstock.com/search/spaceship-inside]
 ### C) Unique architectural features that give a sense of advanced technology and alien design philosophy
 ### D) Dark areas where enemies could lurk, setting up potential jump scares or combat encounters
 
-***
+
