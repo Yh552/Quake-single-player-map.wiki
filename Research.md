@@ -15,6 +15,7 @@ Link :[https://www.shutterstock.com/search/spaceship-inside]
 # Game References
 ![dead-space-media-slider-centrifuge-room-before](https://github.com/Yh552/Quake-single-player-map/assets/117413665/abcf7369-5b2b-45b2-a20b-bfe3273b974c)
 ![isaac_in_game_render jpg adapt crop16x9 1455w 0](https://github.com/Yh552/Quake-single-player-map/assets/117413665/b6bb4894-af93-4781-b687-552f10721d68)
+### The two images from the Dead Space series, I can see a strong connection to the themes and elements I'm trying to capture in my own map. The spaceship settings in both images are very much in line with the dark, foreboding corridors and rooms I want to design. The industrial and gritty aesthetic gives a clear nod to the kind of environment players can expect to navigate. In essence, these images encapsulate the vibe and narrative beats I want to hit. It's about creating a world where every turn could bring a new revelation or a new danger.
 
 
 # Reference 
