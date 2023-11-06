@@ -21,6 +21,6 @@ Link :[https://www.shutterstock.com/search/spaceship-inside]
 # Reference 
 ![image](https://github.com/Yh552/Quake-single-player-map/assets/117413665/2eb65634-ca07-430e-938a-56345c9d866e)
 ### A) Overhead lights creating a dim, eerie glow that casts deep shadows, perfect for creating tension
-### B) Scorch marks and dents that tell a story of past conflicts and set the scene for potential danger
-### C) Unique architectural features that give a sense of advanced technology and alien design philosophy
-### D) Dark areas where enemies could lurk, setting up potential jump scares or combat encounters
+ B) Scorch marks and dents that tell a story of past conflicts and set the scene for potential danger
+ C) Unique architectural features that give a sense of advanced technology and alien design philosophy
+ D) Dark areas where enemies could lurk, setting up potential jump scares or combat encounters
