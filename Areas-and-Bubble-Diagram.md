@@ -22,6 +22,8 @@
 ### Gameplay:
 - The Command Sphere is a key area for both narrative progression and gameplay challenge. Here, players might face a timed challenge to repair consoles while fending off waves of enemies, combining combat with environmental interaction to prevent the lockdown.
 
+***
+
 ### The Lifeblood Engine (Engine Room):
 - In the throbbing heart of the ship, players are tasked with averting a power core meltdown, all while dodging lethal energy surges and the shadows of a possible saboteur.
 ### Gameplay:
