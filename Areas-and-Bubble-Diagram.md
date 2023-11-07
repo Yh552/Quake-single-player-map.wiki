@@ -6,7 +6,9 @@
 ### The Awakening Bay (Sleeping Quarters)
 - This is where crew members, jarred from their sleep by a malfunction, face an erratic AI as they scramble to piece together what went wrong, with their only clues locked away in personal lockers amidst dormant stasis pods.
 ### Gameplay:
-This initial area is a safe zone designed to allow players to get a feel for the movement and basic mechanics without the threat of combat. Puzzles involving activating the correct sequence of consoles could serve as an engaging way to introduce players to the game's interaction system.
+- This initial area is a safe zone designed to allow players to get a feel for the movement and basic mechanics without the threat of combat. Puzzles involving activating the correct sequence of consoles could serve as an engaging way to introduce players to the game's interaction system.
+
+***
 
 ### The Nexus Corridor (Hallway)
 - The ship's lifeline, now a gauntlet of chaos from a rushed evacuation, with essential access cards scattered among the debris.
