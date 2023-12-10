@@ -12,4 +12,5 @@
 [Watch the video walkthrough of my game blockout](https://www.youtube.com/watch?v=jKnVHskc720)
 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jKnVHskc720?si=oASPX_8ckD3YFyk9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+https://github.com/Yh552/Quake-single-player-map/blob/79626eb4e379bbda230f19dc3109605c1c487f92/123123ew.PNG
+[![Alt text for thumbnail](URL-of-thumbnail-image)](https://www.youtube.com/watch?v=jKnVHskc720)
