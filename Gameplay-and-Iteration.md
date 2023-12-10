@@ -3,6 +3,8 @@
 ### Introduction to Gameplay
 In the development of Nexus Escape, the gameplay experience was meticulously crafted to align with the overarching theme of the game - a thrilling journey through a spaceship filled with challenges and surprises. The focus was on creating a cohesive experience that balances exploration, and combat.
 
+***
+
 ### Iterative Design Process
 The design process was highly iterative, with multiple cycles of testing, feedback, and refinement. This approach was crucial in fine-tuning the gameplay mechanics and ensuring that each element of the game contributed to an engaging player experience.
 
