@@ -13,6 +13,6 @@
 
 
 https://github.com/Yh552/Quake-single-player-map/blob/79626eb4e379bbda230f19dc3109605c1c487f92/123123ew.PNG
-[![Alt text for thumbnail](URL-of-thumbnail-image)](https://www.youtube.com/watch?v=jKnVHskc720)
+[![Watch the video walkthrough of my game blockout](https://github.com/Yh552/Quake-single-player-map/blob/79626eb4e379bbda230f19dc3109605c1c487f92/123123ew.PNG)](https://www.youtube.com/watch?v=jKnVHskc720)
 
-https://github.com/Yh552/Quake-single-player-map/blob/79626eb4e379bbda230f19dc3109605c1c487f92/123123ew.PNG?raw=true
+
