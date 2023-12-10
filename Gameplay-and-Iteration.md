@@ -39,3 +39,9 @@ Additionally, I strategically placed textures and objects in the center of the r
 This adjustment made combat encounters more immersive and forced players to be more tactical about their approach. It also ensured that the player's entrance into a room became a part of the combat strategy, rather than just a trigger point for action. The result was a more nuanced and enjoyable combat experience that reinforced the game's overarching theme of a spaceship under siege by alien forces.
 
 Through this iterative process, I learned the importance of considering player psychology and behavior in encounter design. It was a valuable lesson in the delicate balance between challenge and fun, and how environmental design can profoundly impact gameplay dynamics.
+
+***
+### Continuous Improvement
+Game development is an ongoing journey of improvement and learning. Each iteration of Nexus Escape brought new insights, helping to shape a game that I hope players will find both challenging and enjoyable. I look forward to continuing this journey and refining Nexus Escape further in response to player feedback and my growing experience as a game developer.
+
+***
